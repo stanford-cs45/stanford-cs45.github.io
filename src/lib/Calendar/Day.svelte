@@ -23,7 +23,12 @@
 	.day.odd {
 		background-color: #f3f5f8;
 	}
-	.future.future {
+  .day.holiday {
+    background-color: #ffeaa7;
+  }
+	/* Sessions after “today”: white row, italic, muted (fixes old `.future.future` typo). */
+	.day.future,
+	.header.future {
 		background-color: #fff;
 		font-style: italic;
 		color: #888;
@@ -33,15 +38,14 @@
 		margin-bottom: 0.2em;
 		margin-left: -10px;
 		display: grid;
-		grid-template: 'date topic materials assignments' / 0.5fr 1.2fr 0.9fr 0.9fr;
-    column-gap: 4px;
+		grid-template: 'date topic materials assignments due' / 0.5fr 2.0fr 0.9fr 0.9fr 0.9fr;
+		column-gap: 4px;
 		flex-direction: row;
 		flex-wrap: wrap;
 		align-items: center;
 	}
 
 	.header {
-		/* position: relative; */
 		padding-bottom: 0;
 		font-weight: bold;
 		align-items: flex-end;

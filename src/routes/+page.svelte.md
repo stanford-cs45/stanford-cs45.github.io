@@ -1,5 +1,5 @@
 ---
-title: 'CS 45'
+title: 'CS 104'
 ---
 
 <script lang="ts">
@@ -11,15 +11,7 @@ title: 'CS 45'
   import Callout from '$lib/Callout.svelte';
 </script>
 
-# CS 45: Software Tools Every Programmer Should Know
-
-<Callout cardinal>
-We're excited to announce that this class will continue as <strong>CS 104:
-Introduction to Essential Software Systems and Tools</strong> in the 2023-24
-school year.  CS 104 will be an upgraded version of CS 45 taught by Professor
-Achour in Winter Quarter.  If what you see on this website looks interesting,
-you should check it out!
-</Callout>
+# CS 104: Introduction to Essential Software Systems and Tools
 
 ## Course Description
 
@@ -33,9 +25,13 @@ including: security and cryptography, containers and virtual machines, and cloud
 
 ## General Information
 
-This course meets in-person twice a week, Mondays and Wednesdays from 4:30 to 5:50 at 300-300. The
-course is offered for 2 units on a S/NC basis. For more information about the course structure,
-visit the [Course Info]({base}/course_info) page.
+This course meets in-person three times a week, Monday / Wednesday / Friday from 3:00 to 4:20 at
+McCullough 115. The course is offered for 3 units on either a letter grade or a CR/NC basis. For more
+information about the course structure, visit the [Course Info]({base}/course_info) page.
+
+The Monday, Wednesday sessions will consist of guided lectures with in class exercises and live demos, and 
+the Friday session will consist of a lab section with more open-ended exercises. Please bring your computers
+to class if you are able so you can follow along.
 
 ## Computer Setup & Software Installation
 
@@ -49,8 +45,8 @@ help 😄)
 
 ## Course Staff
 
-**Staff Mailing List:**
-[cs45-spr2223-staff@lists.stanford.edu](mailto:cs45-spr2223-staff@lists.stanford.edu)
+<!-- **Staff Mailing List:** -->
+<!-- [cs45-spr2223-staff@lists.stanford.edu](mailto:cs45-spr2223-staff@lists.stanford.edu) -->
 
 <div style="display: flex; flex-wrap: wrap;">
 	{#each class_data.instructors as instructor}
@@ -64,8 +60,8 @@ help 😄)
 	{/each}
 </div>
 
-Unless you're contacting us about OH or something else instructor-specific, please either use the
-staff mailing list or make a post on Ed.
+Unless you're contacting us about OH or something else instructor-specific, please
+ make a post on Ed.
 
 ## Calendar
 
@@ -73,7 +69,7 @@ staff mailing list or make a post on Ed.
 
 ## Attributions
 
-Big thanks to the MIT CSAIL's
+This class is an expanded offering of CS45, a fantastic Stanford course that was originally developed by Akshay Srivatsan, Ayalet Drazen, and Jonathan Kula. Big thanks to the MIT CSAIL's
 [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/) taught by
 [Anish Athalye](https://www.anishathalye.com/), [Jon Gjengset](https://thesquareplanet.com/), and
 [Jose Javier Gonzalez Ortiz](https://josejg.com/)– The Missing Semester was the original inspiration

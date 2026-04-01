@@ -7,5 +7,7 @@
 <style>
 	div {
 		grid-area: assignments;
+    display: flex;
+    flex-wrap: wrap;
 	}
 </style>

@@ -1,161 +1,254 @@
-start_date: 2023/04/03
+start_date: 2026/03/30
 class_days:
   - Monday
   - Wednesday
+  - Friday
 assignment_due_time: 23:59
 
 instructors:
-  - name: Akshay Srivatsan
+  - name: Sara Achour
     role: Instructor
-    email: akshay01@stanford.edu
-    image: /img/akshay.jpg
+    email: sachour@stanford.edu
+    image: /img/sachour.png
     officeHours:
-      - when: 'Thursdays, 10am-12pm'
-        where: 'at/around Gates 478 and on Zoom'
-        url: 'https://stanford.zoom.us/j/99823963312?pwd=ZC96NlZodEg5NldTT0JIcCtCZElWdz09'
-  - name: Ayelet Drazen
-    role: Instructor
-    email: adrazen@stanford.edu
-    image: /img/ayelet.jpg
+      - when: 'In class on Monday, Wednesday, and Friday'
+        where: 'at McCullough 115'
+        #url: ''
+  # Course assistant — edit name, image, email, and office hours below.
+  - name: Kelvin Waititu
+    role: Course Assistant
+    email: kwaititu@stanford.edu
+    image: /img/kelvin_waititu.JPG
     officeHours:
-      - when: Mondays, 3-4pm
-        where: in Huang Basement
-        # url: 'TBD'
-      - when: Tuesdays, 8-9pm
-        where: on Zoom
-        url: https://stanford.zoom.us/j/2035566567?pwd=VXpjbENSY296Z1c0RDlmbytSSHMvZz09
-  - name: Jonathan Kula
-    role: Instructor
-    email: jdkula@stanford.edu
-    image: /img/jonathan.jpg
-    officeHours:
-      - when: 'Wednesday 11am to 12pm (just for week 9)'
-        where: 'on Zoom'
-        url: 'https://stanford.zoom.us/j/99170211188?pwd=RytTUlNVVGZhMVJVMGFMY093ek9pQT09'
-      - when: 'Tuesdays, 5-6pm'
-        where: 'on Zoom'
-        url: 'https://stanford.zoom.us/j/99170211188?pwd=RytTUlNVVGZhMVJVMGFMY093ek9pQT09'
+      - when: 'Saturdays, 10:00 AM - 12:00 PM'
+        where: 'Join on Zoom'
+        url: 'https://stanford.zoom.us/j/95696204338?pwd=ZBE4CqxpoQc3fBILSSFn4nWqGvLiVN.1'
 
+  
 assignments:
+
+  - name: 'Welcome Survey!'
+    points: 2.5
+    due: 2026/04/03
+    materials:
+      handout: 'https://forms.gle/iNK2iRtocUaFqUjQ7'
+    details: |-
+      This survey will help us gauge everyone's level of experience with the topics we will cover in class.
+
+
   - name: 'Assignment 0: Getting Set Up!'
-    points: 1
-    due: 2023/04/12
+    points: 2.5
+    due: 2026/04/03
     materials:
       handout: '/assignments/assign0'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2790820'
+      gradescope: 'https://www.gradescope.com/courses/940340/assignments/5532312'
     details: |-
-      This short assignment is meant to get a basic Unix-compatible shell environment set up on your computer.  We'll do this together in class during the first lecture.
-  - name: 'Assignment 1: _Shell_ We?'
-    points: 3
-    due: 2023/04/19
-    materials:
-      handout: '/assignments/assign1'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2816069'
-    details: |-
-      This assignment consists of two different components:
-        1. You’ll familiarize yourself with RegEx by completing a few exercises
-        2. You’ll combine your RegEx and shell expertise to wrangle some words
-  - name: 'Assignment 2: Bourne to Be Wild'
-    points: 3
-    due: 2023/04/26
-    materials:
-      handout: '/assignments/assign2'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2836843'
-    details: |-
-      This assignment consists of two different components:
-        1. You'll write a simple shell script that does some data analysis
-        2. You’ll get some practice using vim
-  - name: 'Assignment 3: Off The Beaten `$PATH`'
-    points: 3
-    due: 2023/05/03
-    materials:
-      handout: '/assignments/assign3'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2854819'
-    details: |-
-      This assignment consists of three different components:
+      This short assignment is meant to get a basic Unix-compatible shell
+      environment set up on your computer.  We'll do this together in class during the first lecture.
 
-        1. You will modify your `$PATH` variable, shell prompt, and add aliases
-        2. You'll get some practice using the networking tools we learned about in Lecture 8
-        3. You'll run a small server that our grading machine will connect to
-  - name: "Assignment 4: It's `git`-ting HOT in here!"
-    points: 3
-    due: 2023/05/10
+  - name: 'Assignment 1: Shell We'
+    points: 8
+    due: 2026/04/13
     materials:
-      handout: '/assignments/assign4'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2873836'
+      handout: 'https://docs.google.com/document/d/14EOFhHH2Fj02cVXSv5afFhvU78bDTTe3W95sqA_5aco'
+      # gradescope: ''
     details: |-
-      This assignment consists of three different components:
+      This assignment covers shell basics and regular expressions.
 
-        1. Do a Git tutorial
-        2. Practice using Git from the command line
-        3. Practice using GitHub
-  - name: 'Assignment 5: It all `make`s sense!'
-    points: 3
-    due: 2023/05/17
+ 
+  - name: 'Lab 1 Questions: Shell Basics'
+    points: 2
+    due: 2026/04/03
     materials:
-      handout: '/assignments/assign5'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2891087'
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
     details: |-
-      This assignment consists of two different components:
+      This assignment covers shell basics and regular expressions.
 
-      1. Practice using `make` and CI tools
-      2. Practice with profiling tools
+ 
+
+  - name: 'Assignment 2: Bourne to be Wild'
+    points: 8
+    due: 2026/04/24
+    materials:
+     handout: 'https://drive.google.com/drive/folders/1rps7BDy-qm865mlzINh_6-k8n1t958xZ'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell scripting.
+
+  
+  - name: 'Lab 2 Questions: Data Wrangling and Shell Scripting'
+    points: 2
+    due: 2026/04/10
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
+
+
+
+  - name: 'Assignment 3: Off The Beaten Path'
+    points: 8
+    due: 2026/05/04
+    materials:
+     handout: 'https://drive.google.com/drive/folders/1rps7BDy-qm865mlzINh_6-k8n1t958xZ'
+    #  gradescope: ''
+    details: |-
+      This assignment covers networking and playing with the path variable
+
+  
+  - name: 'Lab 3 Questions: Text Editors'
+    points: 2
+    due: 2026/04/17
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
+
+
+
+  - name: 'Assignment 4: Its Git-ing Hot in Here'
+    points: 8
+    due: 2026/05/08
+    materials:
+     handout: 'https://drive.google.com/drive/folders/1rps7BDy-qm865mlzINh_6-k8n1t958xZ'
+    #  gradescope: ''
+    details: |-
+      This assignment covers playing with git and version control.
+      
+ 
+  - name: 'Lab 4 Questions: Command Line Environment and Access Control'
+    points: 2
+    due: 2026/04/24
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
+
+
+
+  - name: 'Assignment 5: It all makes sense'
+    points: 8
+    due: 2026/05/22
+    materials:
+     handout: 'https://drive.google.com/drive/folders/1rps7BDy-qm865mlzINh_6-k8n1t958xZ'
+    #  gradescope: ''
+    details: |-
+      This assignment covers playing with Make, CI and profiling
+   
+
+  - name: 'Lab 5 Questions: Networking'
+    points: 2
+    due: 2026/05/01
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
+
+
+  
   - name: 'Assignment 6: The (Public) Key to My Heart'
-    points: 3
-    due: 2023/05/24
+    points: 8
+    due: 2026/05/25
     materials:
-      handout: '/assignments/assign6'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2900947'
+     handout: 'https://drive.google.com/drive/folders/1rps7BDy-qm865mlzINh_6-k8n1t958xZ'
     details: |-
-      This assignment consists of two different components:
+      This assignment covers playing with encryption and security
+  
+ 
+  - name: 'Lab 6 Questions: Version Management'
+    points: 2
+    due: 2026/05/08
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
 
-      1. Spoof an email
-      2. Set up SSH keys to sign a message
+
   - name: 'Assignment 7: On Cloud Nine'
-    points: 3
+    points: 8
+    due: 2026/06/01
     materials:
-      handout: '/assignments/assign7'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2906434'
-    due: 2023/05/31
+     handout: 'https://drive.google.com/drive/folders/1rps7BDy-qm865mlzINh_6-k8n1t958xZ'
     details: |-
-      This assignment consists of two interconnected components:
+      This assignment covers cloud computing and serverless computing
+   
+  - name: 'Lab 7 Questions: Build Systems, Debugging, and Profiling'
+    points: 2
+    due: 2026/05/15
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
 
-      1. Create and publish a Docker image on DockerHub
-      2. Launch a free tier instance on AWS and run a server on it (the same server you built in part 1!)
-  - name: 'Assignment 8: Codec of Conduct'
-    points: 3
-    due: 2023/06/07
+
+ 
+  - name: 'Assignment 8: Its like Magick'
+    due: 2026/06/05
     materials:
-      handout: '/assignments/assign8'
-      gradescope: 'https://www.gradescope.com/courses/527944/assignments/2919148'
-      files: 'https://cs45.stanford.edu/res/assign8/assign8-files.zip'
-    details:
+      handout: 'https://drive.google.com/drive/folders/1rps7BDy-qm865mlzINh_6-k8n1t958xZ'
+    details: |-
+      This assignment covers media processing and image manipulation.
+
+
+
+  - name: 'Lab 8 Questions: Public/Private Keys'
+    points: 2
+    due: 2026/05/22
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
+
+  - name: 'Lab 9 Questions: Setting up a Cloud Server'
+    points: 2
+    due: 2026/05/29
+    materials:
+      handout: 'https://drive.google.com/drive/folders/1cUcbocj2U-EJKxgpS9r07Zc7vPS6FwcS'
+    #  gradescope: ''
+    details: |-
+      This assignment covers shell basics and regular expressions.
+
+
+
+
   - name: 'Final Project'
-    points: 5
-    due: 2023/06/09
+    due: 2026/06/08
+    points: 15
     materials:
-      handout: '/assignments/final-project.pdf'
-      gradescope - slides: 'https://www.gradescope.com/courses/527944/assignments/2908634'
-      gradescope - written guide: 'https://www.gradescope.com/courses/527944/assignments/2908640'
-    details:
-      For your final project, we want you to explore a tool or concept from the course (or a tool
-      that we didn't discuss in the course but that you are interested in!) in further detail. You
-      will submit both slides and a written guide for the tool or concept you choose.
+      handout: ''
+    details: |-
+      This assignment covers media processing and image manipulation.
+  
+
+ 
 
 lectures:
+
   # Week 1
-  - topic: 'Lecture 1: Course Overview'
+  - topic: 'Lecture 0: In-Class System Setup'
     materials:
-      slides: '/lectures/1-introduction.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=9d9ca2f2-b5b4-4e3d-a31a-afda00707ffb'
-      assignment 0: '/assignments/assign0'
+      slides: ''
+    assignments:
+      assign 0: '/assignments'
+      welcome survey: 'https://forms.gle/wuz3nv2RSjh6SQgk7'
     details: |-
       We covered basic class logistics (also available on the [course info page](/course_info)), and did [Assignment 0](/assignments/assign0) to get everyone set up.
-  - topic: 'Lecture 2: The Shell and Shell Tools'
+  
+  
+  - topic: 'Lecture 1: Course Overview and Shell and Shell Tools'
     materials:
-      slides: '/lectures/2-shell-tools.pdf'
+      slides: 'https://docs.google.com/presentation/d/1LsPZ7OF1voylkvBkN9Dh2b-VkLD_Pe9523_j6gfi99Q/edit'
       notes: '/lectures/2-shell-tools.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8bdcb40f-3f50-472c-ac69-afdc00252948'
+    assignments:
+      assign 1: '/assignments'
     details: |-
       We defined what "the shell" is, went over the history/background of the UNIX operating system and the shell as we know it today, and covered how to use basic shell commands.
 
@@ -163,154 +256,200 @@ lectures:
         * `man` pages (the system manual)
         * [cheat.sh](https://cheat.sh)
         * [devhints.io/bash](https://devhints.io/bash)
-
-      I used a non-standard command `bat` in my lecture demo; the software installation page contains installation instructions if you want to try it out.
+  
+  
+  - topic: 'Lab 1: In-Class Lab on Shell Tools'
+    materials:
+      slides: ''
+      poll: ''
+    details: |-
+      In-class exercises on navigating the shell, creating+manipulating folders and files.
 
   # Week 2
-  - topic: 'Lecture 3: Data Manipulation'
+  - topic: 'Lecture 2: Data wrangling'
     materials:
-      slides: '/lectures/3-data-wrangling.pdf'
-      notes: '/lectures/3-data-wrangling.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e1d128c5-2942-4b01-bfc0-afe3013b4f82'
+      slides: ''
     details: |-
-      We will learn how to efficiently process large datasets (or any other text-based data) from the shell using tools like regular expressions.
+      In-class data wrangling exercises with TA/instructor supervision.
+    due:
+      assign 0: '/assignments'
+      welcome survey: '/assignments'
 
-      There's a great regular expression debugger at [regex101](https:/regex101.com).
-  - topic: 'Lecture 4: Shell Scripting'
+  - topic: 'Lecture 3: Shell Scripting'
     materials:
-      slides: '/lectures/4-shell-scripting.pdf'
-      notes: '/lectures/4-shell-scripting.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c175c09c-496e-40b4-a2f8-afe400017d07'
-      assignment 1: '/assignments/assign1'
+      slides: ''
     details: |-
-      We will learn how to write our own "scripts"—mini-programs that combine shell commands.
-    assignments: Assignment 0 Due
+      Introduction to shell scripting.
+    
+
+  - topic: 'Lab 2: Data wrangling'
+    materials:
+      slides: ''
+    details: |-
+      In-class data wrangling exercises with TA/instructor supervision.
+    assignments:
+      assign 2: '/assignments'
 
   # Week 3
-  - topic: 'Lecture 5: Text Editors'
+  - topic: 'Lecture 4: Shell & Text Editors'
     materials:
-      slides: '/lectures/5-text-editors.pdf'
-      notes: '/lectures/5-text-editors.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=bc6f1c14-a930-431e-ba0f-afe90087c2d4'
+      slides: ''
     details: |-
-      We will compare and contrast different programs commonly used to edit code; namely, the terminal editor vim and the graphical IDE (integrated development environment) Visual Studio Code.
-  - topic: 'Lecture 6: Command Line Environment'
+      Shell scripting and text editors.
+    due:
+      assign 1: '/assignments'
+
+  - topic: 'Lecture 5: Text Editors & CLI I'
     materials:
-      slides: '/lectures/6-command-line-environment.pdf'
-      notes: '/lectures/6-command-line-environment.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=9d3e6e6a-0f78-453c-b190-afea00193bfb'
-      assignment 2: '/assignments/assign2'
+      slides: ''
     details: |-
-      We will delve in more detail into the environment command-line programs run within, including:
-        * how we configure programs
-        * how programs find data (the filesystem)
-        * how we can run multiple programs at the same time
+      Text editors and bash scripting continued.
 
-      We will also cover a terminal multiplexer called `tmux`; be sure to install it using [the instructions on the software page](/software)
-    assignments: Assignment 1 Due
-
+  - topic: 'Lab 3: Shell & Text Editors'
+    details: |-
+      In-class text editor exercises and virtual machine setup with TA/instructor supervision.
+    materials:
+     slides: ''
+    assignments:
+      assign 3: '/assignments'
+  
   # Week 4
-  - topic: 'Lecture 7: Compilers and Package Management'
+  - topic: 'Lecture 6: Text Editors & CLI I'
     materials:
-      slides: '/lectures/7-compilers.pdf'
-      notes: '/lectures/7-compilers.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d2a0af32-23e7-4505-b8c3-aff1004c1d2e'
-    details: |-
-      We will see two related concepts:
-        * how source code (in C and Python) is turned into a program
-        * how we can install programs shared by other people
-  - topic: 'Lecture 8: Computer Networking'
-    details: |-
-      We will learn how computers talk to one another across the internet.
+        slides: ''
+    due:
+        assign 2: '/assignments'
+  
+  - topic: 'Lecture 7: CLI Environment I/II'
     materials:
-      slides: '/lectures/8-networking.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ef14a39d-590d-42df-9726-aff5018578bb'
-      assignment 3: '/assignments/assign3'
-    assignments: Assignment 2 Due
+        slides: ''
+
+  - topic: 'Lab 4'
+    details: |-
+        In-class shell scripting exercises with TA/instructor supervision.
+    materials:
+      slides: ''
+    assignments:
+      assign 4: '/assignments'
 
   # Week 5
-  - topic: 'Lecture 9: Version Control I'
-    details: |-
-      We will learn how to keep track of, switch between, and merge different versions of our code using the popular version control system `git`.
+  - topic: 'Lecture 8: Networking'
     materials:
-      slides: '/lectures/9-version-control.pdf'
-      notes: '/lectures/9-version-control.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=579b269d-0f0d-410a-a504-aff60182b250'
-  - topic: 'Lecture 10: Version Control II'
-    materials:
-      slides: '/lectures/10-version-control.pdf'
-      notes: '/lectures/10-version-control.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ef8803a6-3073-47a8-9679-affc01263458'
-      assignment 4: '/assignments/assign4'
+        slides: ''
     details: |-
-      We will learn how to collaborate with others using `git` and GitHub.
-    assignments: Assignment 3 Due
+        Introduction to networking
+  
+  - topic: 'Lecture 9: Version Control'
+    materials:
+        slides: ''
+    details: |-
+        Introduction to git and version control
+
+  - topic: 'Lab 5'
+    details: |-
+        In-class shell scripting exercises with TA/instructor supervision.
+    materials:
+      slides: ''
+    # assignments:
+    #   assign 5: '/assignments'
+    #   survey 5: '/assignments'
+    due:
+      assign 3: '/assignments'
 
   # Week 6
-  - topic: 'Lecture 11: Build Systems & DevOps'
+  - topic: 'Lecture 10: Version Management'
     materials:
-      slides: '/lectures/11-ci-cd.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d094016c-acf4-41a1-af0d-affd00c90e07'
+        slides: ''
     details: |-
-      We will learn how to set up a system that can automatically compile, test, and deploy our code.
-  - topic: 'Lecture 12: Debugging and Profiling'
+        Version management and version control systems
+  
+  - topic: 'Lecture 11: Build Systems & Dev Ops'
     materials:
-      slides: '/lectures/12-debugging-profiling.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=baf14927-eb28-4c81-ac4a-b000004bacbe'
-      assignment 5: '/assignments/assign5'
+        slides: ''
     details: |-
-      We will cover common debugging strategies and various static analysis tools that can be used to make programming easier.
-    assignments: Assignment 4 Due
+        Build systems and Dev Ops
 
+  - topic: 'Lab 6'
+    details: |-
+        In-class shell scripting exercises with TA/instructor supervision.
+    materials:
+      slides: ''
+    assignments:
+      assign 5: '/assignments'
+  
   # Week 7
-  - topic: 'Lecture 13: Security'
-    details: |-
-      We will introduce the concept of computer security, including different types of attacks you might see in the real world (and strategies to protect yourself from them).
+  - topic: 'Lecture 12: Build Systems'
     materials:
-      slides: '/lectures/13-security.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f1e4808a-7930-4ac5-84d1-b0060015f975'
-  - topic: 'Lecture 14: Cryptography'
+        slides: ''
     details: |-
-      We will see real-world tools used to verify people's identity and keep data secure even in untrustworthy settings (like the internet).
+      Build systems and DevOps
+
+  - topic: 'Lecture 13: Debugging'
     materials:
-      slides: '/lectures/14-cryptography.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=9b7a2a49-dc7e-4724-867f-b009012aafd5'
-      assignment 6: '/assignments/assign6'
-    assignments: Assignment 5 Due
+        slides: ''
+    details: |-
+      Debugging and profiling
+
+  - topic: 'Lab 7'
+    details: |-
+      In-class version management and build systems with TA/instructor supervision.
+    materials:
+      slides: ''
 
   # Week 8
-  - topic: 'Lecture 15: Virtual Machines & Containers'
-    details: |-
-      We will set up and run virtual computers on your real computers, both for security and for ease of software development and deployment.
+  - topic: 'Lecture 14: Security & Cryptography'
     materials:
-      slides: '/lectures/15-vms-containers.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d56ce569-39be-4f2e-8d7f-b00e004a3888'
-      final project: '/assignments/final-project.pdf'
-  - topic: 'Lecture 16: Cloud & Serverless'
+        slides: ''
+    due:
+      assign 5: '/assignments'
+
+  - topic: 'Lecture 15: VMs & Containers'
     materials:
-      slides: '/lectures/16-cloud-serverless.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7689a25e-f0aa-47a3-9568-b00e0054e80a'
-      assignment 7: '/assignments/assign7'
+        slides: ''
+
+  - topic: 'Lab 8'
     details: |-
-      We will set up a connection to a computer running on a "cloud" service, such as Amazon AWS, Google GCP, or Microsoft Azure, and run our own code on it.  We will also set up a simpler service using a "serverless" platform, which is a convenient way of deploying code without much work.
-    assignments: Assignment 6 Due
+      Lab: cryptography with TA/instructor supervision.
+    materials:
+      slides: ''
+    assignments:
+      assign 6: '/assignments'
 
   # Week 9
-  - topic: 'No Lecture: Memorial Day'
-    holiday: yes
-  - topic: 'Lecture 17: Media Encoding'
+  - topic: 'Holiday'
+    holiday: true
     details: |-
-      We will look at how different types of media (text, images, audio, and video) are represented by computers, including the tradeoffs of different formats.
+      No class — Memorial Day.
+
+  - topic: 'Lecture 16: Cloud & Serverless'
     materials:
-      slides: '/lectures/17-encoding.pdf'
-      notes: '/lectures/17-encoding.notes.pdf'
-      lecture video: 'https://stanford-pilot.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f0c35a78-dea8-432b-86c3-b017013d1239'
-      assignment 8: '/assignments/assign8'
-    assignments: Assignment 7 Due
+        slides: ''
+
+  - topic: 'Lab 9'
+    details: |-
+      Lab: setting up a cloud server with TA/instructor supervision.
+    materials:
+      slides: ''
+    assignments:
+      assign 7: '/assignments'
 
   # Week 10
-  - topic: 'Lecture 18: Q&A and Conclusion'
+  - topic: 'Lecture 17: Media & AI'
+    materials:
+        slides: ''
+
+  - topic: 'Lecture 18: AI Tools'
+    materials:
+        slides: ''
+    due:
+      assign 6: '/assignments'
+
+  - topic: 'Lab 10'
     details: |-
-      Whatever topics you find interesting!  Let us know what you want us to cover.
-  - topic: 'No Lecture'
-    assignments: Assignment 8 and Final Project Due
+      Lab: class project with TA/instructor supervision.
+    materials:
+      slides: ''
+    assignments:
+      assign 8: '/assignments'
+    due:
+      assign 7: '/assignments'
